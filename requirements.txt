@@ -21,7 +21,7 @@ colorama==0.4.6
 crispy-bootstrap5==2025.6
 cryptography==45.0.5
 Deprecated==1.2.18
-Django==5.2.4
+Django==5.2.8
 django-allauth==65.10.0
 django-audit-log==0.7.0
 django-axes==8.0.0
